@@ -33,4 +33,4 @@ Founder & Lead Developer at [SoftSync Agency](https://softsync.agency), a softwa
 
 #### Connect
 
-[Website](https://softsync.agency) · [CodeCanyon](https://codecanyon.net/user/softsync_agency/portfolio) · [Email](mailto:hello@softsync.agency) · [YouTube](https://www.youtube.com/@softsync.agency) · [Facebook](https://facebook.com/softsync.agency) · [Instagram](https://instagram.com/softsync.agency)
+[Website](https://softsync.agency) · [CodeCanyon](https://codecanyon.net/user/softsync_agency/portfolio) · [Email](mailto:hello@softsync.agency)
