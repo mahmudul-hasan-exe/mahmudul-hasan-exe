@@ -4,17 +4,6 @@ Founder & Lead Developer at [SoftSync Agency](https://softsync.agency), a softwa
 
 ---
 
-#### Products ([SoftSync Agency](https://softsync.agency) · [CodeCanyon](https://codecanyon.net/user/softsync_agency/portfolio))
-
-- **NutriScan** — AI food nutrition scanner, calorie tracker, and meal planner (Flutter + Next.js admin)
-- **Al Quran Companion** — Complete Islamic app with Quran, Hadith, AI Scholar Assistant, and prayer times (Flutter)
-- **FitSense** — AI personal trainer, smart workout generator, and fitness tracker (Flutter)
-- **HalalLens** — AI Halal food scanner and ingredient analyzer (Flutter)
-- **Edu Solve** — AI learning and study assistant powered by Google Gemini (Flutter)
-- **FrostyStore** — Scalable multi-currency mobile eCommerce app (Flutter + Node.js / MongoDB)
-- **Ultimate Multi-Theme UI Bundle** — Modular Flutter UI kit with 21 themes and 126+ screens
-- **[TikTok Clone Starter](https://softsync.agency/free)** — Free Flutter short-video app starter template
-
 #### Selected Open-Source & Projects
 
 - **[mediaos](https://github.com/mahmudul-hasan-exe/mediaos)** — Multi-tenant newspaper and digital publishing platform
